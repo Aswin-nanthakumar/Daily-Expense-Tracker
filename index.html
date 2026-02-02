@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daily Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>Daily Expense Tracker</h1>
+
+  <div class="form">
+    <input type="text" id="name" placeholder="Expense name">
+    <input type="number" id="amount" placeholder="Amount">
+    <select id="category">
+      <option value="">Select category</option>
+      <option>Food</option>
+      <option>Travel</option>
+      <option>Shopping</option>
+      <option>Bills</option>
+    </select>
+    <button id="add">Add Expense</button>
+  </div>
+
+  <div class="list">
+    <h2>Expenses</h2>
+    <ul id="expenses"></ul>
+  </div>
+
+  <div class="total">
+    Total: ₹ <span id="total">0</span>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
